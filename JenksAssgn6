@@ -1,0 +1,2 @@
+@Library('ansible-shared-library') _
+ansiblePipeline()
